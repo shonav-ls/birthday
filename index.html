@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday My Love! ❤️</title>
+    <!-- CSS file-ah inga link panrom -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Music -->
+    <audio id="bg-music" src="C:\Users\ELCOT\OneDrive\love's store\love\WhatsApp Audio 2026-06-07 at 2.16.27 PM.mpeg" loop></audio>
+
+    <!-- Floating Hearts Background -->
+    <div class="hearts-bg" id="hearts-bg"></div>
+
+    <div class="container">
+        <!-- SLIDE 1: Welcome & Name Banner -->
+        <div class="slide active" id="slide-1">
+            <div class="card animate-fade">
+                <span class="icon">✨</span>
+                <h1>Hey <span class="lover-name-place">My Hero</span>...</h1>
+                <p class="subtitle">En manasula irukuratha unkitta solla iniku thaan correct-ana naal. Ready-ah irukiya?</p>
+                <button class="btn btn-next">Yes, Let's Go! ❤️</button>
+            </div>
+        </div>
+
+        <!-- SLIDE 2: Countdown Timer -->
+        <div class="slide" id="slide-2">
+            <div class="card">
+                <h2>The Big Day Countdown ⏳</h2>
+                <p class="subtitle">Un poranthanaalukaaga intha nodigal varai kaathirukiren...</p>
+                
+                <div class="countdown-container">
+                    <div class="time-box"><span id="days">00</span><p>Days</p></div>
+                    <div class="time-box"><span id="hours">00</span><p>Hours</p></div>
+                    <div class="time-box"><span id="minutes">00</span><p>Mins</p></div>
+                    <div class="time-box"><span id="seconds">00</span><p>Secs</p></div>
+                </div>
+
+                <div class="navigation-btns">
+                    <button class="btn btn-prev">Back</button>
+                    <button class="btn btn-next">Next ✨</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- SLIDE 3: Cute Photo Frame -->
+        <div class="slide" id="slide-3">
+            <div class="card">
+                <h2>My Favorite View 😍</h2>
+                <div class="photo-frame">
+                    <!-- Unga local photo-va intha folder-la pottu "lover.jpg" nu name maathikalam -->
+                    <img src="C:\Users\ELCOT\OneDrive\love's store\6.jpeg" alt="Beautiful Memories" id="lover-photo">
+                </div>
+                <p class="photo-caption">"Intha ulagathulaye romba azhagana smile unnodathu thaan!"</p>
+                
+                <div class="navigation-btns">
+                    <button class="btn btn-prev">Back</button>
+                    <button class="btn btn-next">Read This 📜</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- SLIDE 4: Personal Love Letter -->
+        <div class="slide" id="slide-4">
+            <div class="card">
+                <h2>From My Heart 💖</h2>
+                <div class="letter-box">
+                    <p>En Anbe,</p>
+                    <p>Nee en life-la vanthathuku apram thaan ellamey romba azhaga maaruchu. En valkaiye santhoshama maathuna devadhai nee thaan. Intha poranthanaal la mattum illa, eppavume nee sirichute santhoshama irukanum-nu naan aasai paduren.</p>
+                    <p>I promise to hold your hand through everything. I love you so much da purusha!</p>
+                    <p class="signature">Yours Forever, <br><span class="your-name-place">shona</span></p>
+                </div>
+            
+                <div class="navigation-btns">
+                    <button class="btn btn-prev">Back</button>
+                    <button class="btn btn-next">Special Surprise 🎁</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- SLIDE 5: Virtual Cake Cutting -->
+        <div class="slide" id="slide-5">
+            <div class="card">
+                <h2>Make a Wish! 🎂</h2>
+                <p class="subtitle">Inga iruka Cake-ah click panni candle-ah blow out pannu!</p>
+                
+                <div class="cake-container" id="cake">
+                    <div class="candle" id="candle">🔥</div>
+                    <div class="cake-top"></div>
+                    <div class="cake-bottom"></div>
+                </div>
+
+                <h3 id="cake-wishes" class="hidden-wishes">✨ HAPPY BIRTHDAY MY LOVE!!! 🎉✨</h3>
+
+                <div class="navigation-btns" style="margin-top: 30px;">
+                    <button class="btn btn-prev">Back</button>
+                    <button class="btn" id="play-music-btn">🎵 Music: OFF</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript file-ah inga link panrom -->
+    <script src="script.js"></script>
+</body>
+</html>
